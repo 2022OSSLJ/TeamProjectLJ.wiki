@@ -11,8 +11,4 @@
 
 ### [기능](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EA%B8%B0%EB%8A%A5)
 
-### 역할 분배
-- CRUD 및 파일 저장, 불러오기 구현 
-  - 이상화 
-- 검색기능 구현
-  - 지우형 
+### [역할 분배 ](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%B0%B0)
