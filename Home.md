@@ -10,5 +10,5 @@
 - GCC, C언어
 
 ### [기능](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EA%B8%B0%EB%8A%A5)
-
+### [설계](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EC%84%A4%EA%B3%84)
 ### [역할 분배 ](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%B0%B0)
