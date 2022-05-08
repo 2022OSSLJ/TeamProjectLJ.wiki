@@ -10,6 +10,6 @@
 - GCC, C언어
 
 ### [기능](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EA%B8%B0%EB%8A%A5)
-### [설계](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EC%84%A4%EA%B3%84-%EB%B0%8F-%ED%95%A8%EC%88%98)
+### [설계 및 함수](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EC%84%A4%EA%B3%84-%EB%B0%8F-%ED%95%A8%EC%88%98)
 ### [역할 분배 ](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%B0%B0)
 ### [개발 일정](https://github.com/2022OSSLJ/TeamProjectLJ/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95)
